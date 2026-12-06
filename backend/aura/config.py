@@ -15,6 +15,12 @@ class Settings(BaseSettings):
     main_model: str = "qwen2.5:3b"
     database_url: str = "postgresql://user:password@localhost:5432/aura"
     test_database_url: str | None = None
+    cors_origins: list[str] = [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+    ]
 
 
 settings = Settings()

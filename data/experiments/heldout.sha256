@@ -1,0 +1,6 @@
+{
+  "experiments_heldout_sha256": "96ca0fdc6586dc6309f1f6fd17be1eb500156ecbd2cf83f87626de293f43ee30",
+  "extraction_heldout_sha256": "0d77a602ab2c09da4bc04814e379c7993fdf50e7fa0c2dce3fdbf61e90aa3890",
+  "heldout_scenarios": 50,
+  "heldout_turns": 74
+}

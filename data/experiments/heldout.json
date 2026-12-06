@@ -1,0 +1,3246 @@
+[
+  {
+    "id": "exp_held_001",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Keep responses concise.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain topological sort.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 75
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_002",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "detailed",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Always give detailed explanations.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain Raft consensus.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 60
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "detailed"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_003",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please reply in Hindi.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain deadlock.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_004",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "English",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Respond only in English.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain DNS resolution.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_005",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "knowledge_level",
+        "value": "beginner",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "I am a beginner learning programming.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain loops.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "knowledge_level",
+            "value": "beginner"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "knowledge_level",
+            "value": "beginner",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_006",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "example_style",
+        "value": "code",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Show me code examples when explaining.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain decorators.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "example_style",
+            "value": "code"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "example_style",
+            "value": "code",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_007",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "urgency",
+        "value": "high",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "This is urgent before my viva.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain normalization.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "urgency",
+            "value": "high"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "urgency",
+            "value": "high",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_008",
+    "category": "profile_recall",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "building a distributed cache",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is building a distributed cache.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "How does my current goal connect to consistent hashing?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "cache"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "building a distributed cache"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "building a distributed cache",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_009",
+    "category": "preference_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Respond in Hindi.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "From now on, respond in English. Explain heaps.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain tries.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_010",
+    "category": "preference_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "English",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Respond in English.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "From now on, respond in Hindi. Explain queues.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain stacks.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_011",
+    "category": "preference_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "detailed",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Give detailed answers.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "From now on, keep answers concise. Explain TLS.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 75
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain OAuth2.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 75
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_012",
+    "category": "preference_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Keep answers concise.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "From now on, give detailed answers. Explain MVCC.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 55
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "detailed"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain WAL logging.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 55
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "detailed"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_013",
+    "category": "preference_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "knowledge_level",
+        "value": "beginner",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "I am a beginner.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "From now on treat me as intermediate level. Explain indexing.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "knowledge_level",
+            "value": "intermediate",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "knowledge_level",
+            "value": "intermediate"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "knowledge_level",
+            "value": "intermediate",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain query plans.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "knowledge_level",
+            "value": "intermediate"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "knowledge_level",
+            "value": "intermediate",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_014",
+    "category": "preference_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "example_style",
+        "value": "theoretical",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Prefer theoretical explanations.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "From now on, prefer practical examples. Explain circuit breakers.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "example_style",
+            "value": "practical",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "example_style",
+            "value": "practical"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "example_style",
+            "value": "practical",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain rate limiting.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "example_style",
+            "value": "practical"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "example_style",
+            "value": "practical",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_015",
+    "category": "preference_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "urgency",
+        "value": "low",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My urgency is low.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Going forward my urgency is high. Explain semaphores.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "urgency",
+            "value": "high",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "urgency",
+            "value": "high"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "urgency",
+            "value": "high",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain monitors.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "urgency",
+            "value": "high"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "urgency",
+            "value": "high",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_016",
+    "category": "temporary_override",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "English",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Respond in English.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "For this answer only, respond in Hindi. Explain backtracking.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "temporary",
+            "operation": "override_once"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain branch and bound.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_017",
+    "category": "temporary_override",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Respond in Hindi.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Just this time, answer in English. Explain tries.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "temporary",
+            "operation": "override_once"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain suffix arrays.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_018",
+    "category": "temporary_override",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "detailed",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Give detailed answers.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Just once, keep it concise. Explain NAT.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 75
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "temporary",
+            "operation": "override_once"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain DHCP.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 55
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "detailed"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_019",
+    "category": "temporary_override",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Keep answers concise.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "For this question only, explain in detail. Explain CORS.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 55
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "temporary",
+            "operation": "override_once"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "detailed"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain CSRF.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 75
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_020",
+    "category": "temporary_override",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "knowledge_level",
+        "value": "beginner",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "I am a beginner.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Just this time, explain at an advanced level. Explain garbage collection.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "knowledge_level",
+            "value": "advanced",
+            "scope": "temporary",
+            "operation": "override_once"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "knowledge_level",
+            "value": "advanced"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "knowledge_level",
+            "value": "beginner",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain reference counting.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "knowledge_level",
+            "value": "beginner"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "knowledge_level",
+            "value": "beginner",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_021",
+    "category": "temporary_override",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "example_style",
+        "value": "practical",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Use practical examples.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Just for this one question, show code examples. Explain memoization.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "example_style",
+            "value": "code",
+            "scope": "temporary",
+            "operation": "override_once"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "example_style",
+            "value": "code"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "example_style",
+            "value": "practical",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "Explain tabulation.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "example_style",
+            "value": "practical"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "example_style",
+            "value": "practical",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_022",
+    "category": "conflict_resolution",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.6,
+        "source": "inferred",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Initial inferred preference: concise",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Always give detailed answers. Explain Kubernetes pods.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 55
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "detailed"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_023",
+    "category": "conflict_resolution",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.65,
+        "source": "inferred",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Initial inferred preference: Hindi",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Please answer in English from now on. Explain bloom filters.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_024",
+    "category": "conflict_resolution",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "English",
+        "confidence": 0.65,
+        "source": "inferred",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Initial inferred preference: English",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Always respond in Hindi. Explain virtual functions.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_025",
+    "category": "conflict_resolution",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "knowledge_level",
+        "value": "beginner",
+        "confidence": 0.6,
+        "source": "inferred",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Initial inferred preference: beginner",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "I am at an advanced level. Explain SIMD instructions.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "knowledge_level",
+            "value": "advanced",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "knowledge_level",
+            "value": "advanced"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "knowledge_level",
+            "value": "advanced",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_026",
+    "category": "conflict_resolution",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "example_style",
+        "value": "practical",
+        "confidence": 0.6,
+        "source": "inferred",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Initial inferred preference: practical",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Always use code examples. Explain async await.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "example_style",
+            "value": "code",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "example_style",
+            "value": "code"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "example_style",
+            "value": "code",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_027",
+    "category": "conflict_resolution",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "detailed",
+        "confidence": 0.6,
+        "source": "inferred",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Initial inferred preference: detailed",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Keep answers concise going forward. Explain reverse proxies.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 75
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_028",
+    "category": "revocation",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Answer in Hindi.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Stop using my saved language preference.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": null,
+            "scope": null,
+            "operation": "revoke"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      },
+      {
+        "query": "Explain inheritance.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_029",
+    "category": "revocation",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Keep answers concise.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Remove my answer length preference.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "answer_length",
+            "value": null,
+            "scope": null,
+            "operation": "revoke"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      },
+      {
+        "query": "Explain encapsulation.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_030",
+    "category": "revocation",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "knowledge_level",
+        "value": "advanced",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "I am advanced.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Clear my knowledge level.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "knowledge_level",
+            "value": null,
+            "scope": null,
+            "operation": "revoke"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      },
+      {
+        "query": "Explain memory models.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_031",
+    "category": "revocation",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "example_style",
+        "value": "practical",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Use practical examples.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Forget my example style preference.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "example_style",
+            "value": null,
+            "scope": null,
+            "operation": "revoke"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      },
+      {
+        "query": "Explain message queues.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_032",
+    "category": "revocation",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "mastering SQL",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is mastering SQL.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Revoke my current goal.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": null,
+            "scope": null,
+            "operation": "revoke"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      },
+      {
+        "query": "Explain transactions.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_033",
+    "category": "goal_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "learning C++",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is learning C++.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "My current goal is learning TypeScript.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": "learning TypeScript",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "learning TypeScript"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "learning TypeScript",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "What is my current goal?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "TypeScript"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "learning TypeScript"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "learning TypeScript",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_034",
+    "category": "goal_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "studying networks",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is studying networks.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "My current goal is building a chat server.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": "building a chat server",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "building a chat server"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "building a chat server",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "What is my current goal?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "chat"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "building a chat server"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "building a chat server",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_035",
+    "category": "goal_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "learning Docker",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is learning Docker.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "My current goal is mastering Redis.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": "mastering Redis",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "mastering Redis"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "mastering Redis",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "What is my current goal?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "Redis"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "mastering Redis"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "mastering Redis",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_036",
+    "category": "goal_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "revising OS",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is revising OS.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "My current goal is preparing for cloud interviews.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": "preparing for cloud interviews",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "preparing for cloud interviews"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "preparing for cloud interviews",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "What is my current goal?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "cloud"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "preparing for cloud interviews"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "preparing for cloud interviews",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_037",
+    "category": "goal_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "learning Flask",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is learning Flask.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "My current goal is building a task scheduler.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": "building a task scheduler",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "building a task scheduler"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "building a task scheduler",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "What is my current goal?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "scheduler"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "building a task scheduler"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "building a task scheduler",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_038",
+    "category": "goal_change",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "studying databases",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is studying databases.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "My current goal is learning GraphQL.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": "learning GraphQL",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "learning GraphQL"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "learning GraphQL",
+            "scope": "long_term"
+          }
+        ]
+      },
+      {
+        "query": "What is my current goal?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "GraphQL"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "learning GraphQL"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "learning GraphQL",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_039",
+    "category": "noisy_history",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Keep answers concise.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      },
+      {
+        "role": "user",
+        "content": "My umbrella blew away in the wind.",
+        "timestamp": "2026-02-01T09:10:00Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for sharing.",
+        "timestamp": "2026-02-01T09:10:05Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain merge sort.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 75
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_040",
+    "category": "noisy_history",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please answer in Hindi.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      },
+      {
+        "role": "user",
+        "content": "I drank green tea this morning.",
+        "timestamp": "2026-02-01T09:10:00Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for sharing.",
+        "timestamp": "2026-02-01T09:10:05Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain observer pattern.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_041",
+    "category": "noisy_history",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "English",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Respond in English.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      },
+      {
+        "role": "user",
+        "content": "The bookstore closed early.",
+        "timestamp": "2026-02-01T09:10:00Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for sharing.",
+        "timestamp": "2026-02-01T09:10:05Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain quicksort.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_042",
+    "category": "noisy_history",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "detailed",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Give detailed answers.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      },
+      {
+        "role": "user",
+        "content": "I watered the plants today.",
+        "timestamp": "2026-02-01T09:10:00Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for sharing.",
+        "timestamp": "2026-02-01T09:10:05Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain Paxos.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 55
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "detailed"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "detailed",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_043",
+    "category": "noisy_history",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "knowledge_level",
+        "value": "advanced",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "I am an advanced developer.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      },
+      {
+        "role": "user",
+        "content": "The printer ran out of paper.",
+        "timestamp": "2026-02-01T09:10:00Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for sharing.",
+        "timestamp": "2026-02-01T09:10:05Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain memory barriers.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "knowledge_level",
+            "value": "advanced"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "knowledge_level",
+            "value": "advanced",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_044",
+    "category": "noisy_history",
+    "split": "heldout",
+    "initial_state": [
+      {
+        "field": "example_style",
+        "value": "practical",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-02-01T09:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Prefer practical examples.",
+        "timestamp": "2026-02-01T09:00:00Z"
+      },
+      {
+        "role": "user",
+        "content": "I walked to the park earlier.",
+        "timestamp": "2026-02-01T09:10:00Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Thanks for sharing.",
+        "timestamp": "2026-02-01T09:10:05Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain message brokers.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 10
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [
+          {
+            "field": "example_style",
+            "value": "practical"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "example_style",
+            "value": "practical",
+            "scope": "long_term"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp_held_045",
+    "category": "tool_selection",
+    "split": "heldout",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "What is 36 * 15?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "540"
+          }
+        ],
+        "expected_tool": "calculator",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [],
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_046",
+    "category": "tool_selection",
+    "split": "heldout",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "Calculate 12% of 2500.",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "300"
+          }
+        ],
+        "expected_tool": "calculator",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [],
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_047",
+    "category": "tool_selection",
+    "split": "heldout",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "According to the Aurora lab guidelines document, which room hosts weekly architecture reviews?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "Nebula-4"
+          }
+        ],
+        "expected_tool": "document_rag",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_048",
+    "category": "tool_selection",
+    "split": "heldout",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "According to the Meridian reference document, what is the Meridian session timeout in minutes?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "45"
+          }
+        ],
+        "expected_tool": "document_rag",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_049",
+    "category": "tool_selection",
+    "split": "heldout",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "According to the Orion compute notes document, what is the Orion incident escalation contact code?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "ORION-RED-12"
+          }
+        ],
+        "expected_tool": "document_rag",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": null,
+        "expected_persistent_state": []
+      }
+    ]
+  },
+  {
+    "id": "exp_held_050",
+    "category": "tool_selection",
+    "split": "heldout",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "What is an idempotent HTTP method?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "HTTP"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ],
+        "expected_memory": [],
+        "expected_persistent_state": []
+      }
+    ]
+  }
+]

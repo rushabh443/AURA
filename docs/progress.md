@@ -227,3 +227,88 @@ metrics are reported. See docs/module7_validation.md for exact commands.
 Status: implementation ready; real integration and pilot results pending.
 Module 8 not started. See docs/module7.md for files, architecture, metric
 definitions, limitations, completion criteria and local run instructions.
+
+## C8 — FastAPI Backend
+
+Run date: 2026-12-07
+
+### Architecture Implemented
+- **Core independence preserved**: `AURASystem` (`backend/aura/agent/system.py`) and `backend/aura/db/schema.sql` remain completely independent of FastAPI.
+- **API persistence layer** (`backend/aura/db/api_schema.sql`, `backend/aura/db/conversations.py`): added `ConversationRepository`, `UserRecord`, `ConversationRecord`, `MessageRecord`, and `ConversationDetail` managing PostgreSQL `users`, `conversations`, and `conversation_messages` tables.
+- **FastAPI application** (`backend/aura/api/app.py`, `schemas.py`, `dependencies.py`, `routes/`):
+  - `GET /health`
+  - `POST /users`, `GET /users`, `GET /users/{user_id}`, `GET /users/{user_id}/conversations`
+  - `POST /conversations`, `GET /conversations`, `GET /conversations/{conversation_id}`
+  - `POST /chat` (integrates `AURASystem.answer` with persisted multi-turn history)
+  - `GET /users/{user_id}/memory` (sanitized `SafeMemoryItem` / `SafeHistoryEntry` inspection)
+- **Validation & error handling**: Strict `extra="forbid"` request schemas, non-blank string validators, CORS config (`cors_origins` in `config.py`), and unified `ErrorResponse` handlers (`400`, `404`, `422`, `500`, `503` with credential redaction).
+
+### Dependencies Added
+- `fastapi`, `uvicorn`, `httpx` in `requirements.txt` (installed in `.venv`).
+
+### Verification Results
+- Offline API & unit tests (`python -m pytest backend/tests/test_api.py backend/tests/test_pilot.py backend/tests/test_schemas.py backend/tests/test_extractor.py backend/tests/test_ollama_client.py -m "not integration" -q -rs`): verified after final edit (see exact counts in Module 8 report).
+- PostgreSQL integration tests (`backend/tests/test_api_db.py` and existing DB tests) remain blocked on this machine while PostgreSQL is not running locally.
+- Documentation added in `docs/api.md`.
+
+### Remaining Limitations
+- Live PostgreSQL persistence (`ConversationRepository` in `test_api_db.py`) and live Ollama `/chat` end-to-end calls require a running local PostgreSQL instance and Ollama model.
+
+## C9 — React + TypeScript Frontend
+
+Run date: 2026-12-07
+
+### Architecture Implemented
+- **Vite + React 19 + TypeScript** project under `frontend/` (`package.json`, `tsconfig.json`, `tsconfig.app.json`, `tsconfig.node.json`, `vite.config.ts`, `index.html`, `.env.example`).
+- **Typed API integration** (`frontend/src/types/api.ts`, `frontend/src/api/client.ts`): strict TypeScript types matching FastAPI `schemas.py` and `AuraApiClient` targeting `/health`, `/users`, `/conversations`, `/chat`, and `/users/{user_id}/memory`.
+- **UI components** (`frontend/src/components/`):
+  - `UserBar.tsx`: user switcher, user creation, model selector (`qwen2.5:1.5b`, `qwen2.5:3b`, default), and API/DB health pill.
+  - `ConversationSidebar.tsx`: thread list and new-chat creation.
+  - `ChatPanel.tsx`: message feed, loading indicator, dismissible error banner, composer, and per-turn metadata chips.
+  - `MemoryInspector.tsx`: active/inactive user state, last-turn planner/tool/token/conflict trace, and state transition history without exposing sensitive DB details.
+- **Responsive styling** (`frontend/src/styles.css`): 3-column desktop workbench with mobile drawer toggles (`<= 980px`).
+
+### Dependencies Added
+- Frontend npm dependencies in `frontend/package.json`: `react`, `react-dom`, `vite`, `@vitejs/plugin-react`, `typescript`, `@types/react`, `@types/react-dom`.
+
+### Verification Results
+- `npm run typecheck` (`tsc -b --noEmit`): passed with 0 errors.
+- `npm run build` (`tsc -b && vite build`): passed (`dist/` built cleanly).
+- Documentation added in `docs/frontend.md`.
+
+### Remaining Limitations
+- End-to-end browser verification against a live FastAPI + PostgreSQL + Ollama backend remains pending until local PostgreSQL is running.
+
+## C10 — Full Dataset and Experiments
+
+Run date: 2026-12-07
+
+### Architecture & Datasets Implemented
+- **Schema & Validator** (`backend/aura/evaluation_schemas.py`, `eval/validate_data.py`): added `ExperimentScenario` (`split: Literal["dev", "heldout"]`) while keeping `PilotScenario` (`dev`-only) untouched.
+- **Expanded Dataset** (`data/experiments/dev.json`, `data/experiments/heldout.json`, `data/experiments/docs/knowledge_base.md`): **120 scenarios (178 turns)** across 8 categories (`profile_recall`, `preference_change`, `temporary_override`, `conflict_resolution`, `revocation`, `goal_change`, `noisy_history`, `tool_selection`) with `70` `dev` scenarios (`104` turns) and `50` frozen `heldout` scenarios (`74` turns).
+- **Heldout Freeze Guard** (`data/experiments/heldout.sha256`): SHA-256 verification enforced in `eval/run_experiments.py` (`HeldoutFreezeError` on mismatch).
+- **Experiment & Ablation Runner** (`eval/run_experiments.py`): reuses `S1`–`S5` factory, `pilot.run_pilot`, `GENERATION_OPTIONS`, and `guard_test_database`; adds `category_breakdown.csv`, structured `failures.json`, `RuleOnlyExtractor` ablation (`--ablation rule_only_extractor`), and `--verify-freeze`.
+
+### Verification Results
+- `python eval/validate_data.py`: validated all 169 records (`49` existing + `120` `ExperimentScenario`) with unique IDs.
+- `python eval/run_experiments.py --split all --validate-only --verify-freeze`: verified frozen heldout SHA-256 and validated 120 scenarios.
+- Offline test suite (`test_experiments.py`, `test_api.py`, `test_pilot.py`, `test_schemas.py`, `test_extractor.py`, `test_ollama_client.py` with `-m "not integration"`): passed with 0 failures.
+- Documentation added in `docs/experiments.md`.
+
+### Remaining Limitations
+- Live `S1`–`S5` execution over the 120-scenario dataset and real failure/ablation metrics remain pending until local PostgreSQL (`aura_test`) and Ollama models (`qwen2.5:1.5b`, `qwen2.5:3b`) are run. No metrics have been fabricated.
+
+## C11 — Final Polish, Demonstration and Research Report
+
+Run date: 2026-12-07
+
+### Deliverables Implemented
+- **Database initialization CLI** (`backend/aura/db/init.py`): single-command idempotent initialization for core (`schema.sql`) and API (`api_schema.sql`) PostgreSQL schemas (`--test-db`, `--core-only`, `--check-only`).
+- **Setup & Demo Documentation** (`README.md`, `.env.example`, `docs/demo.md`): updated repository overview for Modules 0–11, PostgreSQL init instructions, FastAPI + React startup, and a 5-turn live demonstration script.
+- **Final Research Report** (`docs/report.md`): complete 15-section research report with Mermaid architecture & 9-node LangGraph diagrams, observed `C0`/`C2`/`C6` experiment tables, partial `S1` pilot observation, honest limitations, and future work with zero fabricated metrics.
+
+### Verification Results
+- Verified `aura.db.init --help`, `aura.cli --help`, FastAPI OpenAPI schema paths, `eval/validate_data.py` (`169` records), `eval/run_experiments.py --split all --validate-only --verify-freeze` (`120` scenarios / `178` turns), offline backend pytest suite, and frontend `npm run typecheck` + `npm run build` after final edits.
+
+### Remaining Limitations
+- Live PostgreSQL + Ollama execution for `test_api_db.py`, existing DB integration tests, `eval/pilot.py` (`S5`), and `eval/run_experiments.py` (`S1–S5`) remains pending on a host running PostgreSQL and Ollama.

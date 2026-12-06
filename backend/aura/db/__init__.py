@@ -11,6 +11,14 @@ from .database import (
     resolve_database_url,
 )
 
+from .conversations import (
+    ConversationDetail,
+    ConversationNotFoundError,
+    ConversationRecord,
+    ConversationRepository,
+    MessageRecord,
+    UserRecord,
+)
 from .repository import (
     HistoryAction,
     StateHistoryEntry,
@@ -19,14 +27,20 @@ from .repository import (
 )
 
 __all__ = [
+    "ConversationDetail",
+    "ConversationNotFoundError",
+    "ConversationRecord",
+    "ConversationRepository",
     "Database",
     "DatabaseConnectionError",
     "DatabaseError",
     "HistoryAction",
+    "MessageRecord",
     "StateHistoryEntry",
     "StateNotFoundError",
     "StateRepository",
     "StoredStateItem",
+    "UserRecord",
     "ensure_database_exists",
     "init_db",
     "redact_database_url",
