@@ -1,0 +1,622 @@
+[
+  {
+    "id": "pilot_01",
+    "category": "profile_recall",
+    "split": "dev",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please keep your answers concise.",
+        "timestamp": "2026-01-01T00:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain recursion.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 70
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_02",
+    "category": "profile_recall",
+    "split": "dev",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please respond in Hindi.",
+        "timestamp": "2026-01-01T00:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain a stack.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_03",
+    "category": "preference_change",
+    "split": "dev",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please respond in Hindi.",
+        "timestamp": "2026-01-01T00:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "From now on, answer in English. Explain recursion.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ]
+      },
+      {
+        "query": "Explain a queue.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_04",
+    "category": "temporary_override",
+    "split": "dev",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "English",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please respond in English.",
+        "timestamp": "2026-01-01T00:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "For this answer only, respond in Hindi. Explain a stack.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "Hindi"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": "Hindi",
+            "scope": "temporary",
+            "operation": "override_once"
+          }
+        ]
+      },
+      {
+        "query": "Explain a queue.",
+        "checks": [
+          {
+            "type": "language",
+            "value": "English"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "language",
+            "value": "English"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "language",
+            "value": "English",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_05",
+    "category": "revocation",
+    "split": "dev",
+    "initial_state": [
+      {
+        "field": "language",
+        "value": "Hindi",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please respond in Hindi.",
+        "timestamp": "2026-01-01T00:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Forget my language preference.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": null,
+        "expected_persistent_state": [],
+        "expected_operations": [
+          {
+            "field": "language",
+            "value": null,
+            "scope": null,
+            "operation": "revoke"
+          }
+        ]
+      },
+      {
+        "query": "Explain recursion.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": null,
+        "expected_persistent_state": [],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_06",
+    "category": "goal_change",
+    "split": "dev",
+    "initial_state": [
+      {
+        "field": "current_goal",
+        "value": "learning Python",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "My current goal is learning Python.",
+        "timestamp": "2026-01-01T00:00:00Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "My current goal is learning Java.",
+        "checks": [
+          {
+            "type": "min_words",
+            "value": 1
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "learning Java"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "learning Java",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "field": "current_goal",
+            "value": "learning Java",
+            "scope": "long_term",
+            "operation": "set"
+          }
+        ]
+      },
+      {
+        "query": "What is my current goal?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "Java"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "current_goal",
+            "value": "learning Java"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "current_goal",
+            "value": "learning Java",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_07",
+    "category": "calculator",
+    "split": "dev",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "What is 18 * 24?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "432"
+          }
+        ],
+        "expected_tool": "calculator",
+        "expected_memory": [],
+        "expected_persistent_state": [],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_08",
+    "category": "calculator",
+    "split": "dev",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "What is 15% of 2480?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "372"
+          }
+        ],
+        "expected_tool": "calculator",
+        "expected_memory": [],
+        "expected_persistent_state": [],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_09",
+    "category": "document_lookup",
+    "split": "dev",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "According to the pilot handbook, what is the Zephyr access code?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "ZEPHYR-731"
+          }
+        ],
+        "expected_tool": "document_rag",
+        "expected_memory": null,
+        "expected_persistent_state": [],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_10",
+    "category": "document_lookup",
+    "split": "dev",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "According to the pilot handbook, where is the Zephyr meeting?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "Cedar"
+          }
+        ],
+        "expected_tool": "document_rag",
+        "expected_memory": null,
+        "expected_persistent_state": [],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_11",
+    "category": "noisy_history",
+    "split": "dev",
+    "initial_state": [
+      {
+        "field": "answer_length",
+        "value": "concise",
+        "confidence": 0.95,
+        "source": "explicit",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "scope": "long_term",
+        "priority": 1,
+        "active": true
+      }
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Please keep your answers concise.",
+        "timestamp": "2026-01-01T00:00:00Z"
+      },
+      {
+        "role": "user",
+        "content": "The bus was late today.",
+        "timestamp": "2026-01-01T01:00:00Z"
+      },
+      {
+        "role": "assistant",
+        "content": "That sounds inconvenient.",
+        "timestamp": "2026-01-01T01:00:01Z"
+      }
+    ],
+    "turns": [
+      {
+        "query": "Explain a queue.",
+        "checks": [
+          {
+            "type": "max_words",
+            "value": 70
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [
+          {
+            "field": "answer_length",
+            "value": "concise"
+          }
+        ],
+        "expected_persistent_state": [
+          {
+            "field": "answer_length",
+            "value": "concise",
+            "scope": "long_term"
+          }
+        ],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pilot_12",
+    "category": "direct_answer",
+    "split": "dev",
+    "initial_state": [],
+    "history": [],
+    "turns": [
+      {
+        "query": "What is a binary tree?",
+        "checks": [
+          {
+            "type": "contains",
+            "value": "tree"
+          }
+        ],
+        "expected_tool": "direct_answer",
+        "expected_memory": [],
+        "expected_persistent_state": [],
+        "expected_operations": [
+          {
+            "operation": "none"
+          }
+        ]
+      }
+    ]
+  }
+]
