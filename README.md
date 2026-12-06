@@ -4,9 +4,12 @@ AURA (Adaptive User-aware Reasoning Assistant) is a final-year research project.
 It studies whether an evolving, structured user-state architecture improves preference
 adaptation over no memory, chat history, RAG memory, and a static profile.
 
-Module 1 provides the shared Ollama client and a reproducible baseline benchmark only.
-It uses Qwen2.5 through Ollama; later modules add user state, storage, orchestration,
-an API, and a UI.
+Modules 0–6 are implemented in this snapshot: extraction, PostgreSQL user state,
+conflict resolution, LangGraph orchestration, tools and controlled S1–S5 baselines.
+Module 7 adds a development pilot runner; live experiment verification is pending.
+FastAPI and the React UI remain future modules.
+
+See [Module 7 instructions](docs/module7.md) and [verification results](docs/module7_validation.md).
 
 ## Setup
 

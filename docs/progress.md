@@ -208,3 +208,22 @@ Raw CSV path: `eval/results/baselines_dev_20261206_235414.csv`
 
 ## Notes
 
+
+## C7 — Evaluation Runner and Development Pilot
+
+Date: 2026-12-07 (India).
+
+Added typed pilot scenarios, a multi-turn S1–S5 runner, 12 development scenarios
+(16 turns), isolated synthetic documents, per-turn JSONL, CSV summaries, failure
+records and reproducibility manifests. Reuses existing baseline interfaces and
+dependencies. State is seeded once for S5; temporary overrides and revocation
+have follow-up checks. Heldout data is unchanged.
+
+Offline validation: 74 passed, 2 deselected; all 49 data records validate.
+Full suite attempt before the final two tests: 72 passed, 2 skipped, 46 PostgreSQL
+setup errors. Real Ollama and PostgreSQL were unavailable. No live quality
+metrics are reported. See docs/module7_validation.md for exact commands.
+
+Status: implementation ready; real integration and pilot results pending.
+Module 8 not started. See docs/module7.md for files, architecture, metric
+definitions, limitations, completion criteria and local run instructions.

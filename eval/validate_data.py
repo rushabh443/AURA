@@ -16,6 +16,7 @@ if str(BACKEND_DIR) not in sys.path:
     sys.path.insert(0, str(BACKEND_DIR))
 
 from aura.schemas import ExtractionExample, TestCase  # noqa: E402
+from aura.evaluation_schemas import PilotScenario
 
 DEFAULT_DATA_DIR = PROJECT_ROOT / "data"
 
@@ -23,6 +24,8 @@ DEFAULT_DATA_DIR = PROJECT_ROOT / "data"
 def _infer_model(rel_path: Path, item: Any) -> type[BaseModel] | None:
     """Choose the target Pydantic model from path location or record keys."""
     parts = set(rel_path.parts)
+    if "pilot" in parts:
+        return PilotScenario
     if "extraction" in parts:
         return ExtractionExample
     if "testcases" in parts:
